@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "curl-8.18.0.tar.xz",
+      "gost12": "45ec7919c296a63ee8336d412c7113ef19060c03f50ece8e37191ab7038c1f8f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "curl-8.18.0.tar.xz",
+      "remote_url": "https://curl.se/download/curl-8.18.0.tar.xz",
+      "sha256": "40df79166e74aa20149365e11ee4c798a46ad57c34e4f68fd13100e2c9a91946",
+      "size": 2801444,
+      "token": "https://curl.se/download/curl-8.18.0.tar.xz",
+      "wanted": "curl-8.18.0.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "curl",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "8.18.0-1",
+    "name": "curl",
+    "release": "1",
+    "version": "8.18.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "curl.spec",
+    "gost12": "44e9a10dc50f7d34bbde44ed09725f258b1f5569c3486cc601f1c6db619852fb",
+    "preprocessed_sha256": "5b1c98ca514b9dd710efe5a092e8b3db8f23a9fd05dff1d5a5bb18dc536cbc39",
+    "sha256": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a"
+  }
+}

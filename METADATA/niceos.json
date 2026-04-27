@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:curl:curl:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "ca-certificates",
+      "libssh2-devel",
+      "openssl-devel"
+    ],
+    "Provides": [
+      "libcurl = 8.18.0-1",
+      "libcurl-devel = 8.18.0-1"
+    ],
+    "Requires": [
+      "ca-certificates",
+      "curl = 8.18.0-1",
+      "curl-libs = 8.18.0-1",
+      "libssh2",
+      "openssl-libs"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/curl@8.18.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c2b3eccfdc71707e106f29994ffde3026287a1451e7bfcd14965c53b174b474c",
+  "metadata_format": 2,
+  "package_dir": "curl",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/curl.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "curl-8.18.0.tar.xz",
+        "gost12": "45ec7919c296a63ee8336d412c7113ef19060c03f50ece8e37191ab7038c1f8f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "curl-8.18.0.tar.xz",
+        "remote_url": "https://curl.se/download/curl-8.18.0.tar.xz",
+        "sha256": "40df79166e74aa20149365e11ee4c798a46ad57c34e4f68fd13100e2c9a91946",
+        "size": 2801444,
+        "token": "https://curl.se/download/curl-8.18.0.tar.xz",
+        "wanted": "curl-8.18.0.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "8.18.0-1",
+    "gost12": "44e9a10dc50f7d34bbde44ed09725f258b1f5569c3486cc601f1c6db619852fb",
+    "license": "MIT",
+    "name_tag": "curl",
+    "preprocessed_sha256": "5b1c98ca514b9dd710efe5a092e8b3db8f23a9fd05dff1d5a5bb18dc536cbc39",
+    "release": "1",
+    "sha256": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a",
+    "summary": "Command line tool and library for transferring data with URLs",
+    "url": "https://curl.se",
+    "version": "8.18.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "curl.se"
+    ]
+  }
+}

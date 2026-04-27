@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://curl.se"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "curl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "curl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "8.18.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c2b3eccfdc71707e106f29994ffde3026287a1451e7bfcd14965c53b174b474c"
+        }
+      ],
+      "purl": "pkg:rpm/curl@8.18.0-1",
+      "type": "library",
+      "version": "8.18.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "40df79166e74aa20149365e11ee4c798a46ad57c34e4f68fd13100e2c9a91946"
+        }
+      ],
+      "name": "curl-8.18.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://curl.se/download/curl-8.18.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "curl-8.18.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://curl.se"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "curl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "curl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "8.18.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c2b3eccfdc71707e106f29994ffde3026287a1451e7bfcd14965c53b174b474c"
+        }
+      ],
+      "purl": "pkg:rpm/curl@8.18.0-1",
+      "type": "library",
+      "version": "8.18.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
