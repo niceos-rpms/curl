@@ -2,12 +2,14 @@
 
 Name:           curl
 Version:        8.18.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Command line tool and library for transferring data with URLs
 Summary(ru):    Инструмент командной строки и библиотека для передачи данных по URL
 License:        MIT
 URL:            https://curl.se
 Source0:        https://curl.se/download/%{name}-%{version}.tar.xz
+
+Patch1001: 	curl-8.18.0-CVE-2026-3805-smb-uaf.patch
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
@@ -147,6 +149,9 @@ install -v -d -m 0755 %{buildroot}%{_docdir}/%{name}-%{version}
 %endif
 
 %changelog
+* Wed Apr 29 2026 Stanislav Belikov <niceos@ncsgp.ru> - 8.18.0-2
+- Backport upstream SMB connection reuse fix for CVE-2026-3805.
+- Keep curl/libcurl on the NiceOS 5.2 stable 8.18.x line to avoid unnecessary behavior changes.
 * Wed Jan 07 2026 NiceOS Team <niceos@ncsgp.ru> - 8.18.0-1
 - Update to 8.18.0
 * Sun Nov 30 2025 Stanislav Belikov <sbelikov@ncsgp.ru> - 8.17.0-1
