@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:curl-8.18.0.tar.xz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "curl",
     "package_fields": {
@@ -9,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "8.18.0-1",
+        "changed": true,
+        "new": "8.18.0-2",
         "old": "8.18.0-1"
       },
       "name": {
@@ -19,8 +25,8 @@
         "old": "curl"
       },
       "release": {
-        "changed": false,
-        "new": "1",
+        "changed": true,
+        "new": "2",
         "old": "1"
       },
       "version": {
@@ -30,10 +36,12 @@
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "curl-8.18.0-CVE-2026-3805-smb-uaf.patch"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
-      "new_total": 1,
+      "new_total": 2,
       "old_total": 1,
       "removed": [],
       "unchanged": [
@@ -42,10 +50,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a",
+      "changed_vs_lock": true,
+      "dst_sha256": "ee2aae8ffafdcacb6673462052f43102a6b44eb741d4e56176c9d25a7ec1488f",
       "exists_in_core": true,
-      "new_sha256": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a",
+      "new_sha256": "ee2aae8ffafdcacb6673462052f43102a6b44eb741d4e56176c9d25a7ec1488f",
       "old_lock_sha256": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a"
     },
     "spec_file": "curl.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "curl",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260429T212653Z"
 }

@@ -1,8 +1,8 @@
 {
   "counts": {
-    "patches": 0,
+    "patches": 1,
     "sources": 1,
-    "total": 1
+    "total": 2
   },
   "items": [
     {
@@ -16,6 +16,18 @@
       "size": 2801444,
       "token": "https://curl.se/download/curl-8.18.0.tar.xz",
       "wanted": "curl-8.18.0.tar.xz"
+    },
+    {
+      "dst_name": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch",
+      "gost12": "401f100b1789e2370ff8499f0856be6156fef47d7a7b7ee60f69ee3a9dd36071",
+      "index": 1001,
+      "kind": "Patch",
+      "pool_path": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch",
+      "remote_url": null,
+      "sha256": "75bde96a4d28ea2b961c985a69cfb9f3ae63d95e51149e56f690b7b6953682cd",
+      "size": 1918,
+      "token": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch",
+      "wanted": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch"
     }
   ],
   "lock_format": 2,
@@ -23,9 +35,9 @@
     "dir": "curl",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "8.18.0-1",
+    "evr": "8.18.0-2",
     "name": "curl",
-    "release": "1",
+    "release": "2",
     "version": "8.18.0"
   },
   "rpmspec_context": {
@@ -35,8 +47,8 @@
   },
   "spec": {
     "file": "curl.spec",
-    "gost12": "44e9a10dc50f7d34bbde44ed09725f258b1f5569c3486cc601f1c6db619852fb",
-    "preprocessed_sha256": "5b1c98ca514b9dd710efe5a092e8b3db8f23a9fd05dff1d5a5bb18dc536cbc39",
-    "sha256": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a"
+    "gost12": "e6d03164163ce4be8181721ed74a3814a4aae43d9dfecea3bf8b3337300792ee",
+    "preprocessed_sha256": "095259ed25952be5f0a16e820c8b4662ad91c7a1c8cd1c548dcc275190fb4fb4",
+    "sha256": "ee2aae8ffafdcacb6673462052f43102a6b44eb741d4e56176c9d25a7ec1488f"
   }
 }

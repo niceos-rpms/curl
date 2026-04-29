@@ -23,20 +23,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "8.18.0-1"
+          "value": "8.18.0-2"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a"
+          "value": "ee2aae8ffafdcacb6673462052f43102a6b44eb741d4e56176c9d25a7ec1488f"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "c2b3eccfdc71707e106f29994ffde3026287a1451e7bfcd14965c53b174b474c"
+          "value": "470498d60d54c99d0f5174cd1d4360bc1feca7404f15389af389af86f654f4cc"
         }
       ],
-      "purl": "pkg:rpm/curl@8.18.0-1",
+      "purl": "pkg:rpm/curl@8.18.0-2",
       "type": "library",
-      "version": "8.18.0-1"
+      "version": "8.18.0-2"
     },
     {
       "hashes": [
@@ -65,6 +65,34 @@
         }
       ],
       "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "75bde96a4d28ea2b961c985a69cfb9f3ae63d95e51149e56f690b7b6953682cd"
+        }
+      ],
+      "name": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1001"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch"
+        }
+      ],
+      "type": "file"
     }
   ],
   "metadata": {
@@ -90,20 +118,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "8.18.0-1"
+          "value": "8.18.0-2"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a"
+          "value": "ee2aae8ffafdcacb6673462052f43102a6b44eb741d4e56176c9d25a7ec1488f"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "c2b3eccfdc71707e106f29994ffde3026287a1451e7bfcd14965c53b174b474c"
+          "value": "470498d60d54c99d0f5174cd1d4360bc1feca7404f15389af389af86f654f4cc"
         }
       ],
-      "purl": "pkg:rpm/curl@8.18.0-1",
+      "purl": "pkg:rpm/curl@8.18.0-2",
       "type": "library",
-      "version": "8.18.0-1"
+      "version": "8.18.0-2"
     },
     "tools": [
       {

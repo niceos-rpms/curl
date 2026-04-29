@@ -13,13 +13,13 @@
       "openssl-devel"
     ],
     "Provides": [
-      "libcurl = 8.18.0-1",
-      "libcurl-devel = 8.18.0-1"
+      "libcurl = 8.18.0-2",
+      "libcurl-devel = 8.18.0-2"
     ],
     "Requires": [
       "ca-certificates",
-      "curl = 8.18.0-1",
-      "curl-libs = 8.18.0-1",
+      "curl = 8.18.0-2",
+      "curl-libs = 8.18.0-2",
       "libssh2",
       "openssl-libs"
     ]
@@ -30,7 +30,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/curl@8.18.0-1"
+    "purl_rpm": "pkg:rpm/curl@8.18.0-2"
   },
   "language_ecosystems": {
     "pypi": {
@@ -40,13 +40,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
-  "lock_sha256": "c2b3eccfdc71707e106f29994ffde3026287a1451e7bfcd14965c53b174b474c",
+  "lock_sha256": "470498d60d54c99d0f5174cd1d4360bc1feca7404f15389af389af86f654f4cc",
   "metadata_format": 2,
   "package_dir": "curl",
   "package_dir_policy": "spec-basename",
@@ -78,21 +78,33 @@
         "size": 2801444,
         "token": "https://curl.se/download/curl-8.18.0.tar.xz",
         "wanted": "curl-8.18.0.tar.xz"
+      },
+      {
+        "dst_name": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch",
+        "gost12": "401f100b1789e2370ff8499f0856be6156fef47d7a7b7ee60f69ee3a9dd36071",
+        "index": 1001,
+        "kind": "Patch",
+        "pool_path": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch",
+        "remote_url": null,
+        "sha256": "75bde96a4d28ea2b961c985a69cfb9f3ae63d95e51149e56f690b7b6953682cd",
+        "size": 1918,
+        "token": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch",
+        "wanted": "curl-8.18.0-CVE-2026-3805-smb-uaf.patch"
       }
     ],
-    "patches_total": 0,
+    "patches_total": 1,
     "sources_total": 1,
-    "total": 1
+    "total": 2
   },
   "spec": {
     "epoch": null,
-    "evr": "8.18.0-1",
-    "gost12": "44e9a10dc50f7d34bbde44ed09725f258b1f5569c3486cc601f1c6db619852fb",
+    "evr": "8.18.0-2",
+    "gost12": "e6d03164163ce4be8181721ed74a3814a4aae43d9dfecea3bf8b3337300792ee",
     "license": "MIT",
     "name_tag": "curl",
-    "preprocessed_sha256": "5b1c98ca514b9dd710efe5a092e8b3db8f23a9fd05dff1d5a5bb18dc536cbc39",
-    "release": "1",
-    "sha256": "59cedb90d9a2fc60f31c7f609add1a544797d6fcc32adf84c9f0f39ea9afae7a",
+    "preprocessed_sha256": "095259ed25952be5f0a16e820c8b4662ad91c7a1c8cd1c548dcc275190fb4fb4",
+    "release": "2",
+    "sha256": "ee2aae8ffafdcacb6673462052f43102a6b44eb741d4e56176c9d25a7ec1488f",
     "summary": "Command line tool and library for transferring data with URLs",
     "url": "https://curl.se",
     "version": "8.18.0"
